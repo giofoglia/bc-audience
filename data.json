@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T21:28:38+00:00",
+ "checked": "2026-12-26T09:39:34+00:00",
  "platforms": [
   {
    "id": "instagram",
@@ -445,7 +445,7 @@
    "metric": "followers",
    "url": "https://www.linkedin.com/company/wearebreakingclouds/",
    "read": "https://www.linkedin.com/company/wearebreakingclouds/",
-   "lastRead": "2026-12-25T21:28:38+00:00",
+   "lastRead": "2026-12-26T09:39:34+00:00",
    "counts": [
     {
      "date": "2026-11-01",
@@ -654,6 +654,10 @@
     {
      "date": "2026-12-25",
      "n": 48
+    },
+    {
+     "date": "2026-12-26",
+     "n": 48
     }
    ]
   },
@@ -663,7 +667,7 @@
    "metric": "subscribers",
    "url": "https://breakingclouds.substack.com/",
    "read": "https://breakingclouds.substack.com/about",
-   "lastRead": "2026-12-25T21:28:38+00:00",
+   "lastRead": "2026-12-26T09:39:34+00:00",
    "counts": [
     {
      "date": "2026-11-01",
@@ -875,6 +879,10 @@
     },
     {
      "date": "2026-12-25",
+     "n": 332
+    },
+    {
+     "date": "2026-12-26",
      "n": 332
     }
    ]
