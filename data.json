@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T07:00:01+00:00",
+ "checked": "2026-12-28T07:05:37+00:00",
  "platforms": [
   {
    "id": "instagram",
@@ -37,7 +37,7 @@
    "metric": "followers",
    "url": "https://www.tiktok.com/@wearebreakingcloud",
    "read": "https://www.tiktok.com/@wearebreakingcloud",
-   "lastRead": "2026-12-25T09:43:05+00:00",
+   "lastRead": "2026-12-28T07:05:37+00:00",
    "counts": [
     {
      "date": "2026-11-01",
@@ -250,6 +250,10 @@
     {
      "date": "2026-12-25",
      "n": 10
+    },
+    {
+     "date": "2026-12-28",
+     "n": 10
     }
    ]
   },
@@ -445,7 +449,7 @@
    "metric": "followers",
    "url": "https://www.linkedin.com/company/wearebreakingclouds/",
    "read": "https://www.linkedin.com/company/wearebreakingclouds/",
-   "lastRead": "2026-12-27T13:43:03+00:00",
+   "lastRead": "2026-12-28T07:05:37+00:00",
    "counts": [
     {
      "date": "2026-11-01",
@@ -662,6 +666,10 @@
     {
      "date": "2026-12-27",
      "n": 48
+    },
+    {
+     "date": "2026-12-28",
+     "n": 48
     }
    ]
   },
@@ -671,7 +679,7 @@
    "metric": "subscribers",
    "url": "https://breakingclouds.substack.com/",
    "read": "https://breakingclouds.substack.com/about",
-   "lastRead": "2026-12-27T13:43:03+00:00",
+   "lastRead": "2026-12-28T07:05:37+00:00",
    "counts": [
     {
      "date": "2026-11-01",
@@ -891,6 +899,10 @@
     },
     {
      "date": "2026-12-27",
+     "n": 332
+    },
+    {
+     "date": "2026-12-28",
      "n": 332
     }
    ]
